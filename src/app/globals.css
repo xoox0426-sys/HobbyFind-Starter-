@@ -1,0 +1,72 @@
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 13%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 13%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 13%;
+    --primary: 349 100% 61%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 97%;
+    --secondary-foreground: 0 0% 13%;
+    --muted: 0 0% 97%;
+    --muted-foreground: 0 0% 28%;
+    --accent: 0 0% 97%;
+    --accent-foreground: 0 0% 13%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 92%;
+    --input: 0 0% 92%;
+    --ring: 349 100% 61%;
+    --radius: 0.5rem;
+    --chart-1: 349 100% 61%;
+    --chart-2: 25 95% 53%;
+    --chart-3: 173 80% 40%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+  }
+
+  .dark {
+    --background: 0 0% 13%;
+    --foreground: 0 0% 97%;
+    --card: 0 0% 13%;
+    --card-foreground: 0 0% 97%;
+    --popover: 0 0% 13%;
+    --popover-foreground: 0 0% 97%;
+    --primary: 349 100% 61%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 18%;
+    --secondary-foreground: 0 0% 97%;
+    --muted: 0 0% 18%;
+    --muted-foreground: 0 0% 65%;
+    --accent: 0 0% 18%;
+    --accent-foreground: 0 0% 97%;
+    --destructive: 0 62% 31%;
+    --destructive-foreground: 0 0% 97%;
+    --border: 0 0% 22%;
+    --input: 0 0% 22%;
+    --ring: 349 100% 61%;
+    --chart-1: 349 100% 61%;
+    --chart-2: 25 95% 53%;
+    --chart-3: 173 80% 40%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Pretendard', 'Inter', var(--font-geist-sans), sans-serif;
+  }
+}
